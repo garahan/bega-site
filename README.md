@@ -1,29 +1,23 @@
-# Bega Garahan — Personal Website
+# Bega Garahan
 
-The source for [garahanov.vercel.app](https://garahanov.vercel.app), a
-professional portfolio covering my experience, education, research, and
-selected writing.
+Personal website and portfolio live at [garahanov.vercel.app](https://garahanov.vercel.app).
 
-## Content
+It brings together my work as a Technical Expert at Apple Japan, my master's research in Policy Sciences at Waseda University, my engineering and international relations background, selected projects, and short journal notes.
 
-- Technical Expert experience at Apple Japan
-- Master’s research in Policy Sciences at Waseda University
-- Engineering and international-relations background
-- Conference paper and selected projects
+## Structure
 
-Public biographical claims are maintained in `lib/content.ts`. Journal entries
-are Markdown files under `content/events`.
+- `lib/content.ts` holds my bio, timeline, publications, and project entries.
+- `content/events/` stores Markdown journal entries rendered with Remark.
+- `app/` and `components/` contain the Next.js App Router pages and UI.
 
-## Development
+## Running locally
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
-
-Before publishing:
+Open [http://localhost:3000](http://localhost:3000). Run typechecking and a production build before pushing:
 
 ```bash
 npm run check
@@ -31,6 +25,4 @@ npm run check
 
 ## Stack
 
-Next.js App Router, React, TypeScript, Tailwind CSS, Framer Motion, and
-Markdown content rendered with Remark. The production site is deployed on
-Vercel.
+Next.js 16, React 19, TypeScript, Tailwind CSS, Framer Motion, Gray Matter, and Vercel.
