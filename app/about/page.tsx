@@ -337,6 +337,7 @@ export default function AboutPage() {
             transition={{ duration: FADE, delay: 0.15, ease: "easeOut" }}
             className="mt-10 flex flex-col gap-4"
           >
+            {profile.contact.email && (
             <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">
               <a
                 href={`mailto:${profile.contact.email}`}
@@ -353,6 +354,7 @@ export default function AboutPage() {
                 </div>
               </a>
             </div>
+            )}
 
             {/* Social links */}
             <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">

@@ -40,7 +40,7 @@ export default function SiteNav() {
             BG
           </span>
           <span className="hidden text-[10px] uppercase tracking-[0.32em] text-[#A1A1A6] transition-colors duration-500 group-hover:text-[#F5F5F0] sm:inline">
-            Garahanov
+            Garahan
           </span>
         </Link>
 

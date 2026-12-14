@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "Garahanov",
+    title: "Garahan",
   },
   icons: {
     icon: [{ url: "/icon-512.png", sizes: "512x512", type: "image/png" }],
@@ -50,7 +50,7 @@ const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Bega Garahan",
-  alternateName: "",
+  
   url: "https://garahanov.vercel.app",
   image: "https://garahanov.vercel.app/images/avatar.jpeg",
   jobTitle: "Technical Expert",

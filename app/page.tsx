@@ -78,7 +78,7 @@ export default function HomePage() {
             >
               Bega
               <br />
-              <span className="text-[#77777D]">Garahanov</span>
+              <span className="text-[#77777D]">Garahan</span>
             </motion.h1>
 
             <motion.p
